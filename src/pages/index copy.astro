@@ -1,0 +1,53 @@
+---
+import Welcome from "../components/Welcome.astro";
+import Layout from "../layouts/Layout.astro";
+import HeroKeyLogo from "@/assets/hero-key-logo.webp";
+import HeroKeyBackground from "@/assets/hero-key-background.webp";
+import LogoVI from "@/assets/logo-vi.svg";
+import BtnReproducir from "@/assets/play-button.svg";
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout>
+  <section>
+    <picture
+      id="hero-key"
+      class="h-screen sm:scale-125 block overflow-hidden fixed"
+    >
+      <img
+        id="hero-key-logo"
+        src={HeroKeyLogo.src}
+        class="absolute w-full h-full object-cover"
+        alt="Logo de Grand Theft Auto"
+      />
+      <img
+        id="hero-key-logo2"
+        src={HeroKeyBackground.src}
+        class="w-full h-full object-cover"
+        alt="Logo de Grand Theft Auto"
+      />
+    </picture>
+
+    <section class="fixed flex justify-center inset-0 items-center">
+      <img
+        src={BtnReproducir.src}
+        alt="Botón de reproducir trailer"
+        class="cursor-pointer duration-300 ease-in hover:scale-105 filter invert brightness-0 sm:w-32 lg:w-50"
+      />
+    </section>
+  </section>
+
+  <header
+    class="flex fixed py-6 px-6 sm:py-10 sm:px-10 md:py-10 md:px-20 items-center lg:p-20 justify-between w-full"
+  >
+    <LogoVI
+      class="size-9 lg:size-15 text-white hover:text-yellow-100 transition-colors cursor-pointer"
+    />
+    <span
+      class="font-bold text-3xl lg:text-7xl cursor-pointer transition ease-in duration-300 hover:scale-110 uppercase"
+      >=</span
+    >
+  </header>
+</Layout>
